@@ -14,7 +14,6 @@ Contains all states that SupercellSWF instance sends during some event.
 - [savingFinish](../wiki/STATES#savingfinish)
 - [texture\_load](../wiki/STATES#texture_load)
 - [texture\_save](../wiki/STATES#texture_save)
-- [unknown\_tag](../wiki/STATES#unknown_tag)
 
 ## Enumeration Members
 
@@ -26,7 +25,7 @@ Indicates when loading of a file starts. Contains only path to file being loaded
 
 #### Defined in
 
-[src/lib/swf.ts:17](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L17)
+[lib/swf.ts:21](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/swf.ts#L21)
 
 ___
 
@@ -38,7 +37,7 @@ Indicates when file is fully loaded. Contains path to loaded file.
 
 #### Defined in
 
-[src/lib/swf.ts:19](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L19)
+[lib/swf.ts:26](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/swf.ts#L26)
 
 ___
 
@@ -50,7 +49,7 @@ Shows progress of resources loading. Has a download percentage in region from 0 
 
 #### Defined in
 
-[src/lib/swf.ts:25](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L25)
+[lib/swf.ts:41](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/swf.ts#L41)
 
 ___
 
@@ -62,7 +61,7 @@ Shows progress of resources saving. Has a save percentage in region from 0 to 10
 
 #### Defined in
 
-[src/lib/swf.ts:27](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L27)
+[lib/swf.ts:46](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/swf.ts#L46)
 
 ___
 
@@ -74,7 +73,7 @@ Indicates when file starts to save. Contains path to file being saved.
 
 #### Defined in
 
-[src/lib/swf.ts:21](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L21)
+[lib/swf.ts:31](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/swf.ts#L31)
 
 ___
 
@@ -86,7 +85,7 @@ Indicates when file is fully saved. Contains path to saved file.
 
 #### Defined in
 
-[src/lib/swf.ts:23](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L23)
+[lib/swf.ts:36](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/swf.ts#L36)
 
 ___
 
@@ -100,7 +99,7 @@ Shows progress of texture loading.
 
 #### Defined in
 
-[src/lib/swf.ts:31](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L31)
+[lib/swf.ts:53](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/swf.ts#L53)
 
 ___
 
@@ -114,16 +113,4 @@ Shows progress of texture saving.
 
 #### Defined in
 
-[src/lib/swf.ts:35](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L35)
-
-___
-
-### unknown\_tag
-
-• **unknown\_tag** = ``8``
-
-Indicates when an unknown tag was found. Quite a rare occurrence.
-
-#### Defined in
-
-[src/lib/swf.ts:37](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L37)
+[lib/swf.ts:60](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/swf.ts#L60)

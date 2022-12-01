@@ -45,11 +45,11 @@
 
 | Name | Type |
 | :------ | :------ |
-| `options?` | `Partial`<`Omit`<[`TextField`](../wiki/TextField), ``"load"`` \| ``"save"`` \| ``"fromJSON"`` \| ``"clone"``\>\> |
+| `options?` | `Partial`<`Omit`<[`TextField`](../wiki/TextField), ``"load"`` \| ``"save"`` \| ``"clone"`` \| ``"fromJSON"``\>\> |
 
 #### Defined in
 
-[src/lib/textfield.ts:83](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/textfield.ts#L83)
+[lib/textfield.ts:83](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/textfield.ts#L83)
 
 ## Properties
 
@@ -61,7 +61,7 @@ Use bold font type
 
 #### Defined in
 
-[src/lib/textfield.ts:34](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/textfield.ts#L34)
+[lib/textfield.ts:34](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/textfield.ts#L34)
 
 ___
 
@@ -73,7 +73,7 @@ Bottom corner position
 
 #### Defined in
 
-[src/lib/textfield.ts:69](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/textfield.ts#L69)
+[lib/textfield.ts:69](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/textfield.ts#L69)
 
 ___
 
@@ -83,7 +83,7 @@ ___
 
 #### Defined in
 
-[src/lib/textfield.ts:80](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/textfield.ts#L80)
+[lib/textfield.ts:80](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/textfield.ts#L80)
 
 ___
 
@@ -93,7 +93,7 @@ ___
 
 #### Defined in
 
-[src/lib/textfield.ts:81](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/textfield.ts#L81)
+[lib/textfield.ts:81](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/textfield.ts#L81)
 
 ___
 
@@ -103,7 +103,7 @@ ___
 
 #### Defined in
 
-[src/lib/textfield.ts:76](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/textfield.ts#L76)
+[lib/textfield.ts:76](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/textfield.ts#L76)
 
 ___
 
@@ -113,7 +113,7 @@ ___
 
 #### Defined in
 
-[src/lib/textfield.ts:77](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/textfield.ts#L77)
+[lib/textfield.ts:77](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/textfield.ts#L77)
 
 ___
 
@@ -123,7 +123,7 @@ ___
 
 #### Defined in
 
-[src/lib/textfield.ts:78](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/textfield.ts#L78)
+[lib/textfield.ts:78](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/textfield.ts#L78)
 
 ___
 
@@ -135,7 +135,7 @@ Something like text centering, still not clear
 
 #### Defined in
 
-[src/lib/textfield.ts:29](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/textfield.ts#L29)
+[lib/textfield.ts:29](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/textfield.ts#L29)
 
 ___
 
@@ -147,7 +147,7 @@ RGBA font color
 
 #### Defined in
 
-[src/lib/textfield.ts:14](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/textfield.ts#L14)
+[lib/textfield.ts:14](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/textfield.ts#L14)
 
 ___
 
@@ -159,7 +159,7 @@ Name of font. Fonts are used from "fonts" folder or from system fonts
 
 #### Defined in
 
-[src/lib/textfield.ts:9](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/textfield.ts#L9)
+[lib/textfield.ts:9](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/textfield.ts#L9)
 
 ___
 
@@ -171,7 +171,7 @@ Font size
 
 #### Defined in
 
-[src/lib/textfield.ts:24](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/textfield.ts#L24)
+[lib/textfield.ts:24](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/textfield.ts#L24)
 
 ___
 
@@ -183,7 +183,7 @@ Use italic font type
 
 #### Defined in
 
-[src/lib/textfield.ts:39](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/textfield.ts#L39)
+[lib/textfield.ts:39](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/textfield.ts#L39)
 
 ___
 
@@ -195,7 +195,7 @@ Left corner position
 
 #### Defined in
 
-[src/lib/textfield.ts:54](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/textfield.ts#L54)
+[lib/textfield.ts:54](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/textfield.ts#L54)
 
 ___
 
@@ -207,7 +207,7 @@ Enables ability to make many lines in TextField object
 
 #### Defined in
 
-[src/lib/textfield.ts:44](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/textfield.ts#L44)
+[lib/textfield.ts:44](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/textfield.ts#L44)
 
 ___
 
@@ -219,7 +219,7 @@ Enables text stroke
 
 #### Defined in
 
-[src/lib/textfield.ts:49](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/textfield.ts#L49)
+[lib/textfield.ts:49](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/textfield.ts#L49)
 
 ___
 
@@ -231,7 +231,7 @@ RGBA outline color
 
 #### Defined in
 
-[src/lib/textfield.ts:19](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/textfield.ts#L19)
+[lib/textfield.ts:19](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/textfield.ts#L19)
 
 ___
 
@@ -243,7 +243,7 @@ Right corner position
 
 #### Defined in
 
-[src/lib/textfield.ts:64](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/textfield.ts#L64)
+[lib/textfield.ts:64](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/textfield.ts#L64)
 
 ___
 
@@ -255,7 +255,7 @@ Placeholer text
 
 #### Defined in
 
-[src/lib/textfield.ts:74](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/textfield.ts#L74)
+[lib/textfield.ts:74](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/textfield.ts#L74)
 
 ___
 
@@ -267,7 +267,7 @@ Top corner position
 
 #### Defined in
 
-[src/lib/textfield.ts:59](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/textfield.ts#L59)
+[lib/textfield.ts:59](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/textfield.ts#L59)
 
 ## Methods
 
@@ -281,7 +281,7 @@ Top corner position
 
 #### Defined in
 
-[src/lib/textfield.ts:256](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/textfield.ts#L256)
+[lib/textfield.ts:256](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/textfield.ts#L256)
 
 ___
 
@@ -301,7 +301,7 @@ ___
 
 #### Defined in
 
-[src/lib/textfield.ts:155](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/textfield.ts#L155)
+[lib/textfield.ts:155](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/textfield.ts#L155)
 
 ___
 
@@ -326,7 +326,7 @@ Current TextField instance
 
 #### Defined in
 
-[src/lib/textfield.ts:93](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/textfield.ts#L93)
+[lib/textfield.ts:93](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/textfield.ts#L93)
 
 ___
 
@@ -349,4 +349,4 @@ Method that writes TextField tag to buffer.
 
 #### Defined in
 
-[src/lib/textfield.ts:183](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/textfield.ts#L183)
+[lib/textfield.ts:183](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/textfield.ts#L183)

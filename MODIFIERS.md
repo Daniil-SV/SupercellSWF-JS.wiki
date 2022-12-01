@@ -17,11 +17,11 @@ Contains types of all currently known modifiers.
 
 • **MASK** = ``0``
 
-Means that next object in frame is a "Mask layer"
+Means that next object in frame is a "Mask layer".
 
 #### Defined in
 
-[src/lib/movie_clip/modifier.ts:12](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/modifier.ts#L12)
+[lib/movie_clip/modifier.ts:15](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/modifier.ts#L15)
 
 ___
 
@@ -29,11 +29,11 @@ ___
 
 • **MASKED** = ``1``
 
-Means that all next objects in frame will be masked by previous "mask layer"
+Means that all next objects in frame will be masked by previous "mask layer".
 
 #### Defined in
 
-[src/lib/movie_clip/modifier.ts:14](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/modifier.ts#L14)
+[lib/movie_clip/modifier.ts:20](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/modifier.ts#L20)
 
 ___
 
@@ -41,8 +41,8 @@ ___
 
 • **UNMASKED** = ``2``
 
-Means that all next objects in frame will not be masked
+Means that all next objects in frame will not be masked.
 
 #### Defined in
 
-[src/lib/movie_clip/modifier.ts:16](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/modifier.ts#L16)
+[lib/movie_clip/modifier.ts:25](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/modifier.ts#L25)

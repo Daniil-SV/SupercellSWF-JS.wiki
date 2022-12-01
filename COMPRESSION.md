@@ -9,6 +9,7 @@ List of all compression methods.
 - [FAST\_LZMA](../wiki/COMPRESSION#fast_lzma)
 - [LZMA](../wiki/COMPRESSION#lzma)
 - [NONE](../wiki/COMPRESSION#none)
+- [ZSTD](../wiki/COMPRESSION#zstd)
 
 ## Enumeration Members
 
@@ -16,11 +17,11 @@ List of all compression methods.
 
 • **FAST\_LZMA** = ``2``
 
-faster but file slightly larger
+Faster but file slightly larger.
 
 #### Defined in
 
-[src/lib/buffer.ts:17](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/buffer.ts#L17)
+[lib/buffer.ts:53](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/buffer.ts#L53)
 
 ___
 
@@ -28,11 +29,11 @@ ___
 
 • **LZMA** = ``1``
 
-slower but compresses better
+Slower but compresses better.
 
 #### Defined in
 
-[src/lib/buffer.ts:15](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/buffer.ts#L15)
+[lib/buffer.ts:48](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/buffer.ts#L48)
 
 ___
 
@@ -40,8 +41,20 @@ ___
 
 • **NONE** = ``0``
 
-Use only for debugging, the game will crash with this compression type
+Use only for debugging, the game will crash with this compression type.
 
 #### Defined in
 
-[src/lib/buffer.ts:13](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/buffer.ts#L13)
+[lib/buffer.ts:43](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/buffer.ts#L43)
+
+___
+
+### ZSTD
+
+• **ZSTD** = ``3``
+
+Zstd offers much faster decompression and stronger compression
+
+#### Defined in
+
+[lib/buffer.ts:58](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/buffer.ts#L58)

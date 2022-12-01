@@ -1,6 +1,6 @@
 # Class: SupercellSWF
 
-The main class that allows you to read and write .sc files
+Main class that allows you to read and write .sc files.
 
 **`Example`**
 
@@ -27,12 +27,12 @@ swf.save(FilePath);
 - [compression](../wiki/SupercellSWF#compression)
 - [exports](../wiki/SupercellSWF#exports)
 - [hasExternalTexture](../wiki/SupercellSWF#hasexternaltexture)
-- [hasLowresTexture](../wiki/SupercellSWF#haslowrestexture)
 - [highresPostfix](../wiki/SupercellSWF#highrespostfix)
 - [lowresPostfix](../wiki/SupercellSWF#lowrespostfix)
 - [progress](../wiki/SupercellSWF#progress)
 - [resources](../wiki/SupercellSWF#resources)
 - [textures](../wiki/SupercellSWF#textures)
+- [useLowresTexture](../wiki/SupercellSWF#uselowrestexture)
 - [useUncommonTexture](../wiki/SupercellSWF#useuncommontexture)
 
 ### Methods
@@ -58,11 +58,11 @@ swf.save(FilePath);
 
 | Name | Type |
 | :------ | :------ |
-| `options?` | `Partial`<`Omit`<[`SupercellSWF`](../wiki/SupercellSWF), ``"progress"`` \| ``"load"`` \| ``"toJSON"`` \| ``"save"`` \| ``"fromJSON"`` \| ``"clone"`` \| ``"loadAsset"`` \| ``"loadExternalTexture"`` \| ``"saveAsset"`` \| ``"saveExternalTexture"``\>\> |
+| `options?` | `Partial`<`Omit`<[`SupercellSWF`](../wiki/SupercellSWF), ``"progress"`` \| ``"load"`` \| ``"save"`` \| ``"clone"`` \| ``"toJSON"`` \| ``"fromJSON"`` \| ``"loadAsset"`` \| ``"loadExternalTexture"`` \| ``"saveAsset"`` \| ``"saveExternalTexture"``\>\> |
 
 #### Defined in
 
-[src/lib/swf.ts:107](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L107)
+[lib/swf.ts:133](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/swf.ts#L133)
 
 ## Properties
 
@@ -72,7 +72,7 @@ swf.save(FilePath);
 
 #### Defined in
 
-[src/lib/swf.ts:105](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L105)
+[lib/swf.ts:131](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/swf.ts#L131)
 
 ___
 
@@ -82,7 +82,7 @@ ___
 
 #### Defined in
 
-[src/lib/swf.ts:103](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L103)
+[lib/swf.ts:129](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/swf.ts#L129)
 
 ___
 
@@ -92,7 +92,7 @@ ___
 
 #### Defined in
 
-[src/lib/swf.ts:102](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L102)
+[lib/swf.ts:128](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/swf.ts#L128)
 
 ___
 
@@ -102,7 +102,7 @@ ___
 
 #### Defined in
 
-[src/lib/swf.ts:104](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L104)
+[lib/swf.ts:130](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/swf.ts#L130)
 
 ___
 
@@ -110,11 +110,11 @@ ___
 
 • **banks**: [`TransformBank`](../wiki/TransformBank)[] = `[]`
 
-List with transformation banks whose index is used in movie clips
+List with transformation banks whose index is used in movie clips.
 
 #### Defined in
 
-[src/lib/swf.ts:90](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L90)
+[lib/swf.ts:116](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/swf.ts#L116)
 
 ___
 
@@ -122,11 +122,11 @@ ___
 
 • **buffer**: [`ScBuffer`](../wiki/ScBuffer)
 
-A variable that is needed to read and write sc by different classes and methods
+A variable that is needed to read and write sc by different classes and methods.
 
 #### Defined in
 
-[src/lib/swf.ts:100](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L100)
+[lib/swf.ts:126](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/swf.ts#L126)
 
 ___
 
@@ -138,7 +138,7 @@ Specifies which compression method the file will use. Please note that there is 
 
 #### Defined in
 
-[src/lib/swf.ts:50](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L50)
+[lib/swf.ts:75](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/swf.ts#L75)
 
 ___
 
@@ -146,11 +146,11 @@ ___
 
 • **exports**: [`Exports`](../wiki/Exports)
 
-Storage of export names for movie clips
+Storage of export names for movie clips.
 
 #### Defined in
 
-[src/lib/swf.ts:70](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L70)
+[lib/swf.ts:96](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/swf.ts#L96)
 
 ___
 
@@ -162,19 +162,7 @@ When enabled, uses second file for textures, otherwise writes everything to one 
 
 #### Defined in
 
-[src/lib/swf.ts:55](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L55)
-
-___
-
-### hasLowresTexture
-
-• **hasLowresTexture**: `boolean` = `false`
-
-When this and hasExternalTexture variable is enabled creates a new file that contains low quality textures.
-
-#### Defined in
-
-[src/lib/swf.ts:60](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L60)
+[lib/swf.ts:80](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/swf.ts#L80)
 
 ___
 
@@ -182,11 +170,11 @@ ___
 
 • **highresPostfix**: `string` = `'_highres'`
 
-Postfix for uncammon texture
+Postfix for uncammon texture.
 
 #### Defined in
 
-[src/lib/swf.ts:80](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L80)
+[lib/swf.ts:106](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/swf.ts#L106)
 
 ___
 
@@ -194,11 +182,11 @@ ___
 
 • **lowresPostfix**: `string` = `'_lowres'`
 
-Postfix for uncammon lowres texture
+Postfix for uncammon lowres texture.
 
 #### Defined in
 
-[src/lib/swf.ts:85](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L85)
+[lib/swf.ts:111](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/swf.ts#L111)
 
 ___
 
@@ -219,7 +207,7 @@ Message properties. Usually stores a percentage of progress.
 
 #### Defined in
 
-[src/lib/swf.ts:117](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L117)
+[lib/swf.ts:144](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/swf.ts#L144)
 
 ___
 
@@ -227,11 +215,11 @@ ___
 
 • **resources**: `Object` = `{}`
 
-Dictionary with all resources that have id
+Dictionary with all resources that have id.
 
 #### Defined in
 
-[src/lib/swf.ts:95](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L95)
+[lib/swf.ts:121](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/swf.ts#L121)
 
 ___
 
@@ -239,11 +227,23 @@ ___
 
 • **textures**: [`Texture`](../wiki/Texture)[] = `[]`
 
-Array of textures (or spritesheets)
+Array of textures (or "spritesheets").
 
 #### Defined in
 
-[src/lib/swf.ts:75](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L75)
+[lib/swf.ts:101](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/swf.ts#L101)
+
+___
+
+### useLowresTexture
+
+• **useLowresTexture**: `boolean` = `false`
+
+Ыpecifies whether file can automatically use lowres file.
+
+#### Defined in
+
+[lib/swf.ts:91](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/swf.ts#L91)
 
 ___
 
@@ -252,11 +252,11 @@ ___
 • **useUncommonTexture**: `boolean` = `false`
 
 When this and hasExternalTexture variable is enabled,
- creates a texture file with highresPostfix and a lowres file with lowresPostfix, regardless of whether hasLowresTexture is enabled.
+creates a texture file with highresPostfix and a lowres file with lowresPostfix, regardless of whether hasLowresTexture is enabled.
 
 #### Defined in
 
-[src/lib/swf.ts:65](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L65)
+[lib/swf.ts:86](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/swf.ts#L86)
 
 ## Methods
 
@@ -264,7 +264,7 @@ When this and hasExternalTexture variable is enabled,
 
 ▸ **clone**(): [`SupercellSWF`](../wiki/SupercellSWF)
 
-Clones a SupercellSWF object
+Clones a SupercellSWF object.
 
 #### Returns
 
@@ -274,7 +274,7 @@ SupercellSWF clone
 
 #### Defined in
 
-[src/lib/swf.ts:519](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L519)
+[lib/swf.ts:595](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/swf.ts#L595)
 
 ___
 
@@ -286,7 +286,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `data` | `any` |
+| `data` | [`JSONObject`](../wiki/JSONObject) |
 
 #### Returns
 
@@ -294,7 +294,7 @@ ___
 
 #### Defined in
 
-[src/lib/swf.ts:456](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L456)
+[lib/swf.ts:499](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/swf.ts#L499)
 
 ___
 
@@ -302,7 +302,7 @@ ___
 
 ▸ **load**(`path`): [`SupercellSWF`](../wiki/SupercellSWF)
 
-Loads content of .sc file with texture
+Loads content of .sc file with texture.
 
 #### Parameters
 
@@ -316,7 +316,7 @@ Loads content of .sc file with texture
 
 #### Defined in
 
-[src/lib/swf.ts:158](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L158)
+[lib/swf.ts:200](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/swf.ts#L200)
 
 ___
 
@@ -340,7 +340,7 @@ Current SupercellSWF instance
 
 #### Defined in
 
-[src/lib/swf.ts:194](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L194)
+[lib/swf.ts:235](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/swf.ts#L235)
 
 ___
 
@@ -348,7 +348,7 @@ ___
 
 ▸ **loadExternalTexture**(`path`): [`SupercellSWF`](../wiki/SupercellSWF)
 
-Loads content of _tex.sс file only, for example, for some kind of texture processing
+Loads content of _tex.sс file only, for example, for some kind of texture processing.
 
 #### Parameters
 
@@ -364,7 +364,7 @@ Current SupercellSWF instance
 
 #### Defined in
 
-[src/lib/swf.ts:226](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L226)
+[lib/swf.ts:267](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/swf.ts#L267)
 
 ___
 
@@ -378,7 +378,7 @@ ___
 
 #### Defined in
 
-[src/lib/swf.ts:543](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L543)
+[lib/swf.ts:619](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/swf.ts#L619)
 
 ___
 
@@ -386,7 +386,7 @@ ___
 
 ▸ **save**(`path`): `void`
 
-Saves all instance data to a .sc file
+Saves all instance data to a .sc file.
 
 #### Parameters
 
@@ -400,7 +400,7 @@ Saves all instance data to a .sc file
 
 #### Defined in
 
-[src/lib/swf.ts:243](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L243)
+[lib/swf.ts:285](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/swf.ts#L285)
 
 ___
 
@@ -408,7 +408,7 @@ ___
 
 ▸ **saveAsset**(`path`): `void`
 
-Saves instance content only, no external texture if enabled
+Saves instance content only, no external texture if enabled.
 
 #### Parameters
 
@@ -422,7 +422,7 @@ Saves instance content only, no external texture if enabled
 
 #### Defined in
 
-[src/lib/swf.ts:266](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L266)
+[lib/swf.ts:306](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/swf.ts#L306)
 
 ___
 
@@ -430,7 +430,7 @@ ___
 
 ▸ **saveExternalTexture**(`path`, `isLowres`): `void`
 
-Saves all textures to an external _tex.sc file
+Saves all textures to an external _tex.sc file.
 
 #### Parameters
 
@@ -445,19 +445,19 @@ Saves all textures to an external _tex.sc file
 
 #### Defined in
 
-[src/lib/swf.ts:394](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L394)
+[lib/swf.ts:436](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/swf.ts#L436)
 
 ___
 
 ### toJSON
 
-▸ **toJSON**(`transformsToInstance?`): `Object`
+▸ **toJSON**(`includeBanks?`): `Object`
 
 #### Parameters
 
 | Name | Type | Default value |
 | :------ | :------ | :------ |
-| `transformsToInstance` | `boolean` | `false` |
+| `includeBanks` | `boolean` | `true` |
 
 #### Returns
 
@@ -467,7 +467,6 @@ ___
 | :------ | :------ |
 | `compression` | `string` |
 | `hasExternalTexture` | `boolean` |
-| `hasLowresTexture` | `boolean` |
 | `highresPostfix` | `string` |
 | `lowresPostfix` | `string` |
 | `modifiers` | {} |
@@ -475,8 +474,9 @@ ___
 | `shapes` | {} |
 | `textFields` | {} |
 | `textures` | [`Texture`](../wiki/Texture)[] |
+| `useLowresTexture` | `boolean` |
 | `useUncommonTexture` | `boolean` |
 
 #### Defined in
 
-[src/lib/swf.ts:408](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/swf.ts#L408)
+[lib/swf.ts:451](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/swf.ts#L451)

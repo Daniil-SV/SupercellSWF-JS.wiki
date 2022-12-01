@@ -2,6 +2,20 @@
 
 Container for graphic objects. Has an ID for use in MovieClip.
 
+**`Example`**
+
+```ts
+// Initializing a shape with one bitmap
+let shape = new Shape({bitmaps: [
+		new ShapeDrawCommand({
+			textureIndex: 0,
+			normalized: true,	//OR : false, and UV: [[0, 0], [128, 0], [128, 128], [0, 128]] // Points on "texture" (Imagine that it is 128x128)
+			uvCoords: [[0, 0], [65535, 0], [65535, 65535], [0, 65535]]
+			xyCoords: [[0, 0], [512, 0], [512, 512], [0, 512]]
+		})
+	]});
+```
+
 ## Table of contents
 
 ### Constructors
@@ -34,7 +48,7 @@ Container for graphic objects. Has an ID for use in MovieClip.
 
 #### Defined in
 
-[src/lib/shape/shape.ts:15](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/shape/shape.ts#L15)
+[lib/shape/index.ts:27](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/shape/index.ts#L27)
 
 ## Properties
 
@@ -46,7 +60,7 @@ List of ShapeDrawCommand objects (aka bitmaps).
 
 #### Defined in
 
-[src/lib/shape/shape.ts:13](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/shape/shape.ts#L13)
+[lib/shape/index.ts:25](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/shape/index.ts#L25)
 
 ## Methods
 
@@ -64,7 +78,7 @@ Clones Shape object.
 
 #### Defined in
 
-[src/lib/shape/shape.ts:118](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/shape/shape.ts#L118)
+[lib/shape/index.ts:118](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/shape/index.ts#L118)
 
 ___
 
@@ -76,7 +90,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `data` | `any` |
+| `data` | [`JSONObject`](../wiki/JSONObject) |
 
 #### Returns
 
@@ -84,7 +98,7 @@ ___
 
 #### Defined in
 
-[src/lib/shape/shape.ts:104](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/shape/shape.ts#L104)
+[lib/shape/index.ts:130](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/shape/index.ts#L130)
 
 ___
 
@@ -109,7 +123,7 @@ Current Shape instance
 
 #### Defined in
 
-[src/lib/shape/shape.ts:25](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/shape/shape.ts#L25)
+[lib/shape/index.ts:39](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/shape/index.ts#L39)
 
 ___
 
@@ -117,7 +131,7 @@ ___
 
 ▸ **save**(`id`, `swf`): `void`
 
-Method that writes Shape tag to buffer.
+Method that writes Shape tag to SWF buffer.
 
 #### Parameters
 
@@ -132,7 +146,7 @@ Method that writes Shape tag to buffer.
 
 #### Defined in
 
-[src/lib/shape/shape.ts:73](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/shape/shape.ts#L73)
+[lib/shape/index.ts:88](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/shape/index.ts#L88)
 
 ___
 
@@ -150,4 +164,4 @@ ___
 
 #### Defined in
 
-[src/lib/shape/shape.ts:98](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/shape/shape.ts#L98)
+[lib/shape/index.ts:124](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/shape/index.ts#L124)

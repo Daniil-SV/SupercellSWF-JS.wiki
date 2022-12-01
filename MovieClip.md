@@ -4,6 +4,23 @@ Objects with animation that user can always see.
 For transformation, it can use all objects that have IDs, including objects similar to itself.
 Also has ID.
 
+**`Example`**
+
+```ts
+// Creating an MovieClip object with 2 frames.
+let movieclip = new MovieClip({
+		frameRate: 30,
+		binds: [
+			{id: 0, name: 'MyFirstBind'},
+			{id: 1, name: 'MySecondBind'}
+		],
+		frames: [
+			new MovieClipFrame({name: 'FirstFrame', elements: [{bind: 0}]}),
+			new MovieClipFrame({name: 'SecondFrame', elements: [{bind: 1}]})
+		]
+});
+```
+
 ## Table of contents
 
 ### Constructors
@@ -14,7 +31,7 @@ Also has ID.
 
 - [bankIndex](../wiki/MovieClip#bankindex)
 - [binds](../wiki/MovieClip#binds)
-- [framerate](../wiki/MovieClip#framerate)
+- [frameRate](../wiki/MovieClip#framerate)
 - [frames](../wiki/MovieClip#frames)
 - [hasBlend](../wiki/MovieClip#hasblend)
 - [nineSlice](../wiki/MovieClip#nineslice)
@@ -39,11 +56,11 @@ Also has ID.
 
 | Name | Type |
 | :------ | :------ |
-| `options?` | `Partial`<`Omit`<[`MovieClip`](../wiki/MovieClip), ``"load"`` \| ``"toJSON"`` \| ``"save"`` \| ``"fromJSON"`` \| ``"clone"`` \| ``"toTransforms"`` \| ``"toBank"``\>\> |
+| `options?` | `Partial`<`Omit`<[`MovieClip`](../wiki/MovieClip), ``"load"`` \| ``"save"`` \| ``"clone"`` \| ``"toJSON"`` \| ``"fromJSON"`` \| ``"toTransforms"`` \| ``"toBank"``\>\> |
 
 #### Defined in
 
-[src/lib/movie_clip/movie_clip.ts:66](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/movie_clip.ts#L66)
+[lib/movie_clip/index.ts:80](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/index.ts#L80)
 
 ## Properties
 
@@ -56,7 +73,7 @@ Can be changed or used if all banks are full.
 
 #### Defined in
 
-[src/lib/movie_clip/movie_clip.ts:59](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/movie_clip.ts#L59)
+[lib/movie_clip/index.ts:73](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/index.ts#L73)
 
 ___
 
@@ -69,19 +86,19 @@ May also have a name or a specific blending method.
 
 #### Defined in
 
-[src/lib/movie_clip/movie_clip.ts:42](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/movie_clip.ts#L42)
+[lib/movie_clip/index.ts:56](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/index.ts#L56)
 
 ___
 
-### framerate
+### frameRate
 
-• **framerate**: `number` = `0`
+• **frameRate**: `number` = `0`
 
-Frame per second
+Frame per second.
 
 #### Defined in
 
-[src/lib/movie_clip/movie_clip.ts:36](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/movie_clip.ts#L36)
+[lib/movie_clip/index.ts:50](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/index.ts#L50)
 
 ___
 
@@ -93,7 +110,7 @@ List of frames in which objects from binds are transformed.
 
 #### Defined in
 
-[src/lib/movie_clip/movie_clip.ts:47](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/movie_clip.ts#L47)
+[lib/movie_clip/index.ts:61](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/index.ts#L61)
 
 ___
 
@@ -109,20 +126,20 @@ It has not been used in sc files for a very long time.
 
 #### Defined in
 
-[src/lib/movie_clip/movie_clip.ts:64](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/movie_clip.ts#L64)
+[lib/movie_clip/index.ts:78](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/index.ts#L78)
 
 ___
 
 ### nineSlice
 
-• **nineSlice**: [`Box`](../wiki/Box) = `undefined`
+• **nineSlice**: [`Rectangle`](../wiki/Rectangle) = `undefined`
 
 [Scale 9 grid, 9-slice scaling, 9-slicing or 9-patch](https://en.wikipedia.org/wiki/9-slice_scaling)
  is a sprite resizing technique to proportionally scale an image by splitting it in a grid of nine parts.
 
 #### Defined in
 
-[src/lib/movie_clip/movie_clip.ts:53](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/movie_clip.ts#L53)
+[lib/movie_clip/index.ts:67](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/index.ts#L67)
 
 ## Methods
 
@@ -140,7 +157,7 @@ Clones MovieClip object.
 
 #### Defined in
 
-[src/lib/movie_clip/movie_clip.ts:369](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/movie_clip.ts#L369)
+[lib/movie_clip/index.ts:363](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/index.ts#L363)
 
 ___
 
@@ -152,7 +169,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `data` | `any` |
+| `data` | [`JSONObject`](../wiki/JSONObject) |
 
 #### Returns
 
@@ -160,7 +177,7 @@ ___
 
 #### Defined in
 
-[src/lib/movie_clip/movie_clip.ts:350](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/movie_clip.ts#L350)
+[lib/movie_clip/index.ts:389](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/index.ts#L389)
 
 ___
 
@@ -185,7 +202,7 @@ Current MovieClip instance
 
 #### Defined in
 
-[src/lib/movie_clip/movie_clip.ts:76](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/movie_clip.ts#L76)
+[lib/movie_clip/index.ts:92](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/index.ts#L92)
 
 ___
 
@@ -193,7 +210,7 @@ ___
 
 ▸ **save**(`id`, `swf`): `void`
 
-Method that writes MovieClip tag to buffer.
+Method that writes MovieClip tag to SWF buffer.
 
 #### Parameters
 
@@ -208,7 +225,7 @@ Method that writes MovieClip tag to buffer.
 
 #### Defined in
 
-[src/lib/movie_clip/movie_clip.ts:182](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/movie_clip.ts#L182)
+[lib/movie_clip/index.ts:198](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/index.ts#L198)
 
 ___
 
@@ -232,7 +249,7 @@ Current MovieClip object
 
 #### Defined in
 
-[src/lib/movie_clip/movie_clip.ts:274](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/movie_clip.ts#L274)
+[lib/movie_clip/index.ts:293](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/index.ts#L293)
 
 ___
 
@@ -248,14 +265,14 @@ ___
 | :------ | :------ |
 | `bankIndex` | `number` |
 | `binds` | [`Bind`](../wiki/Bind)[] |
-| `framerate` | `number` |
+| `frameRate` | `number` |
 | `frames` | [`MovieClipFrame`](../wiki/MovieClipFrame)[] |
 | `hasBlend` | `boolean` |
-| `nineSlice` | [`Box`](../wiki/Box) |
+| `nineSlice` | [`Rectangle`](../wiki/Rectangle) |
 
 #### Defined in
 
-[src/lib/movie_clip/movie_clip.ts:339](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/movie_clip.ts#L339)
+[lib/movie_clip/index.ts:378](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/index.ts#L378)
 
 ___
 
@@ -279,4 +296,4 @@ Current MovieClip object
 
 #### Defined in
 
-[src/lib/movie_clip/movie_clip.ts:256](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/movie_clip.ts#L256)
+[lib/movie_clip/index.ts:273](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/index.ts#L273)

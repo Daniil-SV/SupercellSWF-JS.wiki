@@ -1,6 +1,6 @@
 # supercell-swf
 
-Class for managing export names
+Class for managing export names.
 
 ## Table of contents
 
@@ -39,7 +39,7 @@ Class for managing export names
 
 #### Defined in
 
-[src/lib/exports.ts:8](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/exports.ts#L8)
+[lib/exports.ts:10](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/exports.ts#L10)
 
 ___
 
@@ -49,7 +49,7 @@ ___
 
 #### Defined in
 
-[src/lib/exports.ts:7](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/exports.ts#L7)
+[lib/exports.ts:9](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/exports.ts#L9)
 
 ## Methods
 
@@ -57,7 +57,7 @@ ___
 
 ▸ **addExport**(`id`, `name`): [`Exports`](../wiki/Exports)
 
-Adds a new export name
+Adds a new export name.
 
 #### Parameters
 
@@ -74,7 +74,7 @@ Current Exports object
 
 #### Defined in
 
-[src/lib/exports.ts:53](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/exports.ts#L53)
+[lib/exports.ts:58](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/exports.ts#L58)
 
 ___
 
@@ -82,7 +82,7 @@ ___
 
 ▸ **clone**(): [`Exports`](../wiki/Exports)
 
-Clones a Exports storage object
+Clones a Exports storage object.
 
 #### Returns
 
@@ -92,7 +92,7 @@ Exports clone
 
 #### Defined in
 
-[src/lib/exports.ts:135](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/exports.ts#L135)
+[lib/exports.ts:146](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/exports.ts#L146)
 
 ___
 
@@ -116,7 +116,7 @@ Export name ID
 
 #### Defined in
 
-[src/lib/exports.ts:123](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/exports.ts#L123)
+[lib/exports.ts:133](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/exports.ts#L133)
 
 ___
 
@@ -124,7 +124,7 @@ ___
 
 ▸ **getExports**(): `string`[]
 
-Gives all export names
+Gives all export names.
 
 #### Returns
 
@@ -134,7 +134,7 @@ Array of export names
 
 #### Defined in
 
-[src/lib/exports.ts:88](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/exports.ts#L88)
+[lib/exports.ts:95](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/exports.ts#L95)
 
 ___
 
@@ -142,7 +142,7 @@ ___
 
 ▸ **getExportsById**(`id`): `string`[]
 
-Returns all export names associated with given ID
+Returns all export names associated with given ID.
 
 #### Parameters
 
@@ -158,7 +158,7 @@ Array of export names
 
 #### Defined in
 
-[src/lib/exports.ts:105](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/exports.ts#L105)
+[lib/exports.ts:114](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/exports.ts#L114)
 
 ___
 
@@ -166,7 +166,7 @@ ___
 
 ▸ **getIds**(): `number`[]
 
-Gives all IDs
+Gives all IDs.
 
 #### Returns
 
@@ -176,7 +176,7 @@ Array of IDs
 
 #### Defined in
 
-[src/lib/exports.ts:96](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/exports.ts#L96)
+[lib/exports.ts:104](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/exports.ts#L104)
 
 ___
 
@@ -184,7 +184,7 @@ ___
 
 ▸ **load**(`swf`): [`Exports`](../wiki/Exports)
 
-Method that loads a exprot names from a buffer
+Method that loads a exprot names from a buffer.
 
 #### Parameters
 
@@ -200,7 +200,7 @@ Current Exports object
 
 #### Defined in
 
-[src/lib/exports.ts:15](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/exports.ts#L15)
+[lib/exports.ts:18](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/exports.ts#L18)
 
 ___
 
@@ -208,7 +208,7 @@ ___
 
 ▸ **removeExport**(`toRemove`): [`Exports`](../wiki/Exports)
 
-Removes an ID (and all export names associated with it) or an export name
+Removes an ID (and all export names associated with it) or an export name.
 
 #### Parameters
 
@@ -224,7 +224,7 @@ Current Exports object
 
 #### Defined in
 
-[src/lib/exports.ts:64](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/exports.ts#L64)
+[lib/exports.ts:70](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/exports.ts#L70)
 
 ___
 
@@ -232,7 +232,7 @@ ___
 
 ▸ **save**(`swf`): `void`
 
-Method that writes export names to buffer
+Method that writes export names to SWF buffer.
 
 #### Parameters
 
@@ -246,4 +246,4 @@ Method that writes export names to buffer
 
 #### Defined in
 
-[src/lib/exports.ts:37](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/exports.ts#L37)
+[lib/exports.ts:41](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/exports.ts#L41)

@@ -35,11 +35,11 @@ It is used because maximum number of transformations (uint16 - 65535) is sometim
 
 | Name | Type |
 | :------ | :------ |
-| `options?` | `Partial`<`Omit`<[`TransformBank`](../wiki/TransformBank), ``"load"`` \| ``"save"`` \| ``"fromJSON"`` \| ``"clone"`` \| ``"addMatrix"`` \| ``"addColor"`` \| ``"canStoreTransforms"`` \| ``"cleanup"``\>\> |
+| `options?` | `Partial`<`Omit`<[`TransformBank`](../wiki/TransformBank), ``"load"`` \| ``"save"`` \| ``"clone"`` \| ``"fromJSON"`` \| ``"addMatrix"`` \| ``"addColor"`` \| ``"canStoreTransforms"`` \| ``"cleanup"``\>\> |
 
 #### Defined in
 
-[src/lib/transforms/bank.ts:27](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/bank.ts#L27)
+[lib/bank/index.ts:27](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/index.ts#L27)
 
 ## Properties
 
@@ -51,7 +51,7 @@ Array with color transforms that bank has
 
 #### Defined in
 
-[src/lib/transforms/bank.ts:25](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/bank.ts#L25)
+[lib/bank/index.ts:25](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/index.ts#L25)
 
 ___
 
@@ -63,7 +63,7 @@ Array with matrices that bank has
 
 #### Defined in
 
-[src/lib/transforms/bank.ts:20](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/bank.ts#L20)
+[lib/bank/index.ts:20](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/index.ts#L20)
 
 ## Methods
 
@@ -87,7 +87,7 @@ Color index. Returns undefined if color cannot be placed here
 
 #### Defined in
 
-[src/lib/transforms/bank.ts:93](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/bank.ts#L93)
+[lib/bank/index.ts:93](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/index.ts#L93)
 
 ___
 
@@ -111,7 +111,7 @@ Matrix index. Returns undefined if matrix cannot be placed here
 
 #### Defined in
 
-[src/lib/transforms/bank.ts:72](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/bank.ts#L72)
+[lib/bank/index.ts:72](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/index.ts#L72)
 
 ___
 
@@ -134,7 +134,7 @@ Determines whether a list of transformations can fit into a bank.
 
 #### Defined in
 
-[src/lib/transforms/bank.ts:115](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/bank.ts#L115)
+[lib/bank/index.ts:115](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/index.ts#L115)
 
 ___
 
@@ -154,7 +154,7 @@ ___
 
 #### Defined in
 
-[src/lib/transforms/bank.ts:149](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/bank.ts#L149)
+[lib/bank/index.ts:149](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/index.ts#L149)
 
 ___
 
@@ -172,7 +172,7 @@ Clones Bank object.
 
 #### Defined in
 
-[src/lib/transforms/bank.ts:228](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/bank.ts#L228)
+[lib/bank/index.ts:228](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/index.ts#L228)
 
 ___
 
@@ -192,7 +192,7 @@ ___
 
 #### Defined in
 
-[src/lib/transforms/bank.ts:206](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/bank.ts#L206)
+[lib/bank/index.ts:206](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/index.ts#L206)
 
 ___
 
@@ -216,7 +216,7 @@ Current TransformBank instance
 
 #### Defined in
 
-[src/lib/transforms/bank.ts:36](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/bank.ts#L36)
+[lib/bank/index.ts:36](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/index.ts#L36)
 
 ___
 
@@ -239,4 +239,4 @@ Method that writes Bank tag to buffer.
 
 #### Defined in
 
-[src/lib/transforms/bank.ts:53](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/bank.ts#L53)
+[lib/bank/index.ts:53](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/index.ts#L53)

@@ -49,11 +49,11 @@ An object that can change size, shape, and position of an object in a MovieClipF
 
 | Name | Type |
 | :------ | :------ |
-| `options?` | `Partial`<`Omit`<[`Matrix`](../wiki/Matrix), ``"scale"`` \| ``"transform"`` \| ``"load"`` \| ``"toJSON"`` \| ``"save"`` \| ``"fromJSON"`` \| ``"clone"`` \| ``"getRotationX"`` \| ``"rotateX"`` \| ``"getRotationY"`` \| ``"rotateY"`` \| ``"getScaleX"`` \| ``"scaleX"`` \| ``"getScaleY"`` \| ``"scaleY"`` \| ``"getScale"`` \| ``"getTranslation"`` \| ``"estimate"``\>\> |
+| `options?` | `Partial`<`Omit`<[`Matrix`](../wiki/Matrix), ``"scale"`` \| ``"transform"`` \| ``"load"`` \| ``"save"`` \| ``"clone"`` \| ``"toJSON"`` \| ``"fromJSON"`` \| ``"getRotationX"`` \| ``"rotateX"`` \| ``"getRotationY"`` \| ``"rotateY"`` \| ``"getScaleX"`` \| ``"scaleX"`` \| ``"getScaleY"`` \| ``"scaleY"`` \| ``"getScale"`` \| ``"getTranslation"`` \| ``"estimate"``\>\> |
 
 #### Defined in
 
-[src/lib/transforms/matrix.ts:45](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/matrix.ts#L45)
+[lib/bank/matrix.ts:45](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/matrix.ts#L45)
 
 ## Properties
 
@@ -65,7 +65,7 @@ Scale X
 
 #### Defined in
 
-[src/lib/transforms/matrix.ts:13](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/matrix.ts#L13)
+[lib/bank/matrix.ts:13](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/matrix.ts#L13)
 
 ___
 
@@ -77,7 +77,7 @@ Skew X
 
 #### Defined in
 
-[src/lib/transforms/matrix.ts:18](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/matrix.ts#L18)
+[lib/bank/matrix.ts:18](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/matrix.ts#L18)
 
 ___
 
@@ -89,7 +89,7 @@ Skew Y
 
 #### Defined in
 
-[src/lib/transforms/matrix.ts:23](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/matrix.ts#L23)
+[lib/bank/matrix.ts:23](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/matrix.ts#L23)
 
 ___
 
@@ -101,7 +101,7 @@ Scale Y
 
 #### Defined in
 
-[src/lib/transforms/matrix.ts:28](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/matrix.ts#L28)
+[lib/bank/matrix.ts:28](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/matrix.ts#L28)
 
 ___
 
@@ -113,7 +113,7 @@ When enabled, uses a smaller divisor so matrix becomes more accurate.
 
 #### Defined in
 
-[src/lib/transforms/matrix.ts:43](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/matrix.ts#L43)
+[lib/bank/matrix.ts:43](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/matrix.ts#L43)
 
 ___
 
@@ -125,7 +125,7 @@ Translation X
 
 #### Defined in
 
-[src/lib/transforms/matrix.ts:33](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/matrix.ts#L33)
+[lib/bank/matrix.ts:33](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/matrix.ts#L33)
 
 ___
 
@@ -137,7 +137,7 @@ Translation Y
 
 #### Defined in
 
-[src/lib/transforms/matrix.ts:38](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/matrix.ts#L38)
+[lib/bank/matrix.ts:38](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/matrix.ts#L38)
 
 ## Methods
 
@@ -155,7 +155,7 @@ Matrix clone
 
 #### Defined in
 
-[src/lib/transforms/matrix.ts:360](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/matrix.ts#L360)
+[lib/bank/matrix.ts:360](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/matrix.ts#L360)
 
 ___
 
@@ -184,7 +184,7 @@ Matrix with results
 
 #### Defined in
 
-[src/lib/transforms/matrix.ts:223](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/matrix.ts#L223)
+[lib/bank/matrix.ts:223](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/matrix.ts#L223)
 
 ___
 
@@ -204,7 +204,7 @@ ___
 
 #### Defined in
 
-[src/lib/transforms/matrix.ts:368](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/matrix.ts#L368)
+[lib/bank/matrix.ts:368](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/matrix.ts#L368)
 
 ___
 
@@ -222,7 +222,7 @@ Rotation angle in radians
 
 #### Defined in
 
-[src/lib/transforms/matrix.ts:98](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/matrix.ts#L98)
+[lib/bank/matrix.ts:98](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/matrix.ts#L98)
 
 ___
 
@@ -240,7 +240,7 @@ Rotation angle in radians
 
 #### Defined in
 
-[src/lib/transforms/matrix.ts:124](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/matrix.ts#L124)
+[lib/bank/matrix.ts:124](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/matrix.ts#L124)
 
 ___
 
@@ -258,7 +258,7 @@ Overall scale factor
 
 #### Defined in
 
-[src/lib/transforms/matrix.ts:189](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/matrix.ts#L189)
+[lib/bank/matrix.ts:189](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/matrix.ts#L189)
 
 ___
 
@@ -276,7 +276,7 @@ Scale factor on X-axis
 
 #### Defined in
 
-[src/lib/transforms/matrix.ts:151](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/matrix.ts#L151)
+[lib/bank/matrix.ts:151](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/matrix.ts#L151)
 
 ___
 
@@ -294,7 +294,7 @@ Scale factor on Y-axis
 
 #### Defined in
 
-[src/lib/transforms/matrix.ts:170](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/matrix.ts#L170)
+[lib/bank/matrix.ts:170](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/matrix.ts#L170)
 
 ___
 
@@ -312,7 +312,7 @@ Translation x, Translation y
 
 #### Defined in
 
-[src/lib/transforms/matrix.ts:212](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/matrix.ts#L212)
+[lib/bank/matrix.ts:212](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/matrix.ts#L212)
 
 ___
 
@@ -337,7 +337,7 @@ Current Matrix instance
 
 #### Defined in
 
-[src/lib/transforms/matrix.ts:55](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/matrix.ts#L55)
+[lib/bank/matrix.ts:55](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/matrix.ts#L55)
 
 ___
 
@@ -361,7 +361,7 @@ Current matrix instance
 
 #### Defined in
 
-[src/lib/transforms/matrix.ts:107](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/matrix.ts#L107)
+[lib/bank/matrix.ts:107](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/matrix.ts#L107)
 
 ___
 
@@ -385,7 +385,7 @@ Current matrix instance
 
 #### Defined in
 
-[src/lib/transforms/matrix.ts:134](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/matrix.ts#L134)
+[lib/bank/matrix.ts:134](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/matrix.ts#L134)
 
 ___
 
@@ -407,7 +407,7 @@ Method that writes Matrix tag to buffer
 
 #### Defined in
 
-[src/lib/transforms/matrix.ts:77](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/matrix.ts#L77)
+[lib/bank/matrix.ts:77](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/matrix.ts#L77)
 
 ___
 
@@ -431,7 +431,7 @@ Current matrix instance
 
 #### Defined in
 
-[src/lib/transforms/matrix.ts:201](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/matrix.ts#L201)
+[lib/bank/matrix.ts:201](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/matrix.ts#L201)
 
 ___
 
@@ -455,7 +455,7 @@ Current matrix instance
 
 #### Defined in
 
-[src/lib/transforms/matrix.ts:160](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/matrix.ts#L160)
+[lib/bank/matrix.ts:160](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/matrix.ts#L160)
 
 ___
 
@@ -479,7 +479,7 @@ Current matrix instance
 
 #### Defined in
 
-[src/lib/transforms/matrix.ts:179](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/matrix.ts#L179)
+[lib/bank/matrix.ts:179](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/matrix.ts#L179)
 
 ___
 
@@ -493,7 +493,7 @@ ___
 
 #### Defined in
 
-[src/lib/transforms/matrix.ts:364](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/matrix.ts#L364)
+[lib/bank/matrix.ts:364](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/matrix.ts#L364)
 
 ___
 
@@ -517,4 +517,4 @@ Transformed points
 
 #### Defined in
 
-[src/lib/transforms/matrix.ts:342](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/matrix.ts#L342)
+[lib/bank/matrix.ts:342](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/matrix.ts#L342)

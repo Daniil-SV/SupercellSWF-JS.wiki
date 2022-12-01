@@ -1,6 +1,6 @@
 # Enumeration: FILTERS
 
-List of all [texture filters](https://www.learnopengles.com/android-lesson-six-an-introduction-to-texture-filtering/)
+List of all [texture filters](https://www.learnopengles.com/android-lesson-six-an-introduction-to-texture-filtering/).
 
 ## Table of contents
 
@@ -18,7 +18,7 @@ List of all [texture filters](https://www.learnopengles.com/android-lesson-six-a
 
 #### Defined in
 
-[src/lib/texture/texture.ts:34](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/texture/texture.ts#L34)
+[lib/texture/index.ts:37](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/texture/index.ts#L37)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[src/lib/texture/texture.ts:36](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/texture/texture.ts#L36)
+[lib/texture/index.ts:39](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/texture/index.ts#L39)
 
 ___
 
@@ -38,4 +38,4 @@ ___
 
 #### Defined in
 
-[src/lib/texture/texture.ts:35](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/texture/texture.ts#L35)
+[lib/texture/index.ts:38](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/texture/index.ts#L38)

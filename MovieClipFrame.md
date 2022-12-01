@@ -2,6 +2,26 @@
 
 Frame of MovieClip that is needed to transform objects on user screen.
 
+**`Example`**
+
+```ts
+// Create a frame named "Frame" that contains first Bind from Movieclip.binds without color transform.
+// Matrix contains index of matrix in swf.banks[MovieClip.bankIndex].matrices.
+let frame = new MovieClipFrame({
+		name: 'Frame',
+		elements: [{bind: 0, matrix: 0, color: undefined}]
+});
+// Cases for which you need to use MovieClip.toBank method.
+let frame = new MovieClipFrame({
+		name: 'Frame',
+		elements: [{
+	 		bind: 0,
+	 		matrix: new Matrix({tx: 10}) //OR [1, 0, 0, 1, 10, 0] ,
+	 		color: undefined
+		}]
+});
+```
+
 ## Table of contents
 
 ### Constructors
@@ -31,11 +51,11 @@ Frame of MovieClip that is needed to transform objects on user screen.
 
 | Name | Type |
 | :------ | :------ |
-| `options?` | `Partial`<`Omit`<[`MovieClipFrame`](../wiki/MovieClipFrame), ``"load"`` \| ``"toJSON"`` \| ``"save"`` \| ``"fromJSON"`` \| ``"clone"``\>\> |
+| `options?` | `Partial`<`Omit`<[`MovieClipFrame`](../wiki/MovieClipFrame), ``"load"`` \| ``"save"`` \| ``"clone"`` \| ``"toJSON"`` \| ``"fromJSON"``\>\> |
 
 #### Defined in
 
-[src/lib/movie_clip/frame.ts:20](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/frame.ts#L20)
+[lib/movie_clip/frame.ts:37](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/frame.ts#L37)
 
 ## Properties
 
@@ -44,11 +64,11 @@ Frame of MovieClip that is needed to transform objects on user screen.
 • **elements**: [`FrameElement`](../wiki/FrameElement)[] = `[]`
 
 List of objects that will be shown in the frame
-(Note the order works like layers but in reverse order)
+(Note the order works like layers but in reverse order).
 
 #### Defined in
 
-[src/lib/movie_clip/frame.ts:18](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/frame.ts#L18)
+[lib/movie_clip/frame.ts:35](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/frame.ts#L35)
 
 ___
 
@@ -56,11 +76,11 @@ ___
 
 • **name**: `string` = `undefined`
 
-Name of frame object
+Name of frame object.
 
 #### Defined in
 
-[src/lib/movie_clip/frame.ts:12](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/frame.ts#L12)
+[lib/movie_clip/frame.ts:29](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/frame.ts#L29)
 
 ## Methods
 
@@ -78,7 +98,7 @@ Cloned MovieClipFrame
 
 #### Defined in
 
-[src/lib/movie_clip/frame.ts:68](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/frame.ts#L68)
+[lib/movie_clip/frame.ts:76](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/frame.ts#L76)
 
 ___
 
@@ -90,7 +110,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `data` | `any` |
+| `data` | [`JSONObject`](../wiki/JSONObject) |
 
 #### Returns
 
@@ -98,7 +118,7 @@ ___
 
 #### Defined in
 
-[src/lib/movie_clip/frame.ts:58](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/frame.ts#L58)
+[lib/movie_clip/frame.ts:92](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/frame.ts#L92)
 
 ___
 
@@ -123,7 +143,7 @@ Number of elements
 
 #### Defined in
 
-[src/lib/movie_clip/frame.ts:30](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/frame.ts#L30)
+[lib/movie_clip/frame.ts:49](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/frame.ts#L49)
 
 ___
 
@@ -131,7 +151,7 @@ ___
 
 ▸ **save**(`buffer`): `void`
 
-Method that writes Frame tag to buffer.
+Method that writes Frame tag to MovieClip buffer.
 
 #### Parameters
 
@@ -145,23 +165,18 @@ Method that writes Frame tag to buffer.
 
 #### Defined in
 
-[src/lib/movie_clip/frame.ts:41](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/frame.ts#L41)
+[lib/movie_clip/frame.ts:61](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/frame.ts#L61)
 
 ___
 
 ### toJSON
 
-▸ **toJSON**(): `Object`
+▸ **toJSON**(): [`JSONObject`](../wiki/JSONObject)
 
 #### Returns
 
-`Object`
-
-| Name | Type |
-| :------ | :------ |
-| `elements` | [`FrameElement`](../wiki/FrameElement)[] |
-| `name` | `string` |
+[`JSONObject`](../wiki/JSONObject)
 
 #### Defined in
 
-[src/lib/movie_clip/frame.ts:51](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/frame.ts#L51)
+[lib/movie_clip/frame.ts:85](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/frame.ts#L85)

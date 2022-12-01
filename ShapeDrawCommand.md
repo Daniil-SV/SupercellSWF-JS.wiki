@@ -1,6 +1,7 @@
 # Class: ShapeDrawCommand
 
-Graphic object or 2D mesh. Uses textures to "cut" sprite and use it in Shape
+Graphic object or 2D mesh. Uses textures to "cut" sprite and use it in Shape.
+For example go to Shape class.
 
 ## Table of contents
 
@@ -40,11 +41,11 @@ Graphic object or 2D mesh. Uses textures to "cut" sprite and use it in Shape
 
 | Name | Type |
 | :------ | :------ |
-| `options?` | `Partial`<[`ShapeDrawCommand`](../wiki/ShapeDrawCommand)\> |
+| `options?` | `Partial`<`Omit`<[`ShapeDrawCommand`](../wiki/ShapeDrawCommand), ``"normalize"`` \| ``"load"`` \| ``"save"`` \| ``"clone"`` \| ``"toJSON"`` \| ``"fromJSON"`` \| ``"denormalize"`` \| ``"getImage"``\>\> |
 
 #### Defined in
 
-[src/lib/shape/ShapeDrawCommand.ts:41](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/shape/ShapeDrawCommand.ts#L41)
+[lib/shape/ShapeDrawCommand.ts:43](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/shape/ShapeDrawCommand.ts#L43)
 
 ## Properties
 
@@ -57,7 +58,7 @@ It is still not very clear why this boolean is needed,
 
 #### Defined in
 
-[src/lib/shape/ShapeDrawCommand.ts:34](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/shape/ShapeDrawCommand.ts#L34)
+[lib/shape/ShapeDrawCommand.ts:36](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/shape/ShapeDrawCommand.ts#L36)
 
 ___
 
@@ -69,7 +70,7 @@ Shows if UV is normalized.
 
 #### Defined in
 
-[src/lib/shape/ShapeDrawCommand.ts:39](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/shape/ShapeDrawCommand.ts#L39)
+[lib/shape/ShapeDrawCommand.ts:41](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/shape/ShapeDrawCommand.ts#L41)
 
 ___
 
@@ -81,7 +82,7 @@ Texture index in SupercellSWF.textures.
 
 #### Defined in
 
-[src/lib/shape/ShapeDrawCommand.ts:15](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/shape/ShapeDrawCommand.ts#L15)
+[lib/shape/ShapeDrawCommand.ts:17](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/shape/ShapeDrawCommand.ts#L17)
 
 ___
 
@@ -95,7 +96,7 @@ ___
 
 #### Defined in
 
-[src/lib/shape/ShapeDrawCommand.ts:28](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/shape/ShapeDrawCommand.ts#L28)
+[lib/shape/ShapeDrawCommand.ts:30](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/shape/ShapeDrawCommand.ts#L30)
 
 ___
 
@@ -108,7 +109,7 @@ Must contain at least 3 point.
 
 #### Defined in
 
-[src/lib/shape/ShapeDrawCommand.ts:21](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/shape/ShapeDrawCommand.ts#L21)
+[lib/shape/ShapeDrawCommand.ts:23](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/shape/ShapeDrawCommand.ts#L23)
 
 ## Methods
 
@@ -126,7 +127,7 @@ Clones ShapeDrawCommand object.
 
 #### Defined in
 
-[src/lib/shape/ShapeDrawCommand.ts:413](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/shape/ShapeDrawCommand.ts#L413)
+[lib/shape/ShapeDrawCommand.ts:410](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/shape/ShapeDrawCommand.ts#L410)
 
 ___
 
@@ -148,7 +149,7 @@ Denormalizes UV coordinates and turns them into points on texture
 
 #### Defined in
 
-[src/lib/shape/ShapeDrawCommand.ts:292](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/shape/ShapeDrawCommand.ts#L292)
+[lib/shape/ShapeDrawCommand.ts:306](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/shape/ShapeDrawCommand.ts#L306)
 
 ___
 
@@ -160,7 +161,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `data` | `any` |
+| `data` | [`JSONObject`](../wiki/JSONObject) |
 
 #### Returns
 
@@ -168,7 +169,7 @@ ___
 
 #### Defined in
 
-[src/lib/shape/ShapeDrawCommand.ts:400](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/shape/ShapeDrawCommand.ts#L400)
+[lib/shape/ShapeDrawCommand.ts:430](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/shape/ShapeDrawCommand.ts#L430)
 
 ___
 
@@ -181,7 +182,7 @@ ___
 | Name | Type | Default value | Description |
 | :------ | :------ | :------ | :------ |
 | `swf` | [`SupercellSWF`](../wiki/SupercellSWF) | `undefined` | SupercellSWF instance |
-| `useNearest` | `boolean` | `false` | Whether to use nearest angle. Making better looking sprites. |
+| `useNearest` | `boolean` | `false` | Whether to use nearest angle. Making better looking sprites |
 
 #### Returns
 
@@ -191,7 +192,7 @@ Returns Image-js instance
 
 #### Defined in
 
-[src/lib/shape/ShapeDrawCommand.ts:310](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/shape/ShapeDrawCommand.ts#L310)
+[lib/shape/ShapeDrawCommand.ts:325](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/shape/ShapeDrawCommand.ts#L325)
 
 ___
 
@@ -200,10 +201,6 @@ ___
 ▸ **load**(`tag`, `swf`): [`ShapeDrawCommand`](../wiki/ShapeDrawCommand)
 
 Method that loads a DrawCommand tag from a buffer.
-
-**`Retur`**
-
-[Draw command](../wiki/ShapeDrawCommand) current instance
 
 #### Parameters
 
@@ -216,9 +213,11 @@ Method that loads a DrawCommand tag from a buffer.
 
 [`ShapeDrawCommand`](../wiki/ShapeDrawCommand)
 
+Current ShapeDrawCommand instance
+
 #### Defined in
 
-[src/lib/shape/ShapeDrawCommand.ts:206](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/shape/ShapeDrawCommand.ts#L206)
+[lib/shape/ShapeDrawCommand.ts:216](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/shape/ShapeDrawCommand.ts#L216)
 
 ___
 
@@ -240,7 +239,7 @@ Normalizes UV coordinates and turns them into values from 0 to 65535
 
 #### Defined in
 
-[src/lib/shape/ShapeDrawCommand.ts:275](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/shape/ShapeDrawCommand.ts#L275)
+[lib/shape/ShapeDrawCommand.ts:288](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/shape/ShapeDrawCommand.ts#L288)
 
 ___
 
@@ -248,7 +247,7 @@ ___
 
 ▸ **save**(`buffer`): [`ShapeDrawCommand`](../wiki/ShapeDrawCommand)
 
-Method that writes DrawCommand tag to buffer.
+Method that writes DrawCommand tag to Shape buffer.
 
 #### Parameters
 
@@ -264,7 +263,7 @@ Current ShapeDrawCommand instance
 
 #### Defined in
 
-[src/lib/shape/ShapeDrawCommand.ts:244](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/shape/ShapeDrawCommand.ts#L244)
+[lib/shape/ShapeDrawCommand.ts:256](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/shape/ShapeDrawCommand.ts#L256)
 
 ___
 
@@ -286,7 +285,7 @@ ___
 
 #### Defined in
 
-[src/lib/shape/ShapeDrawCommand.ts:390](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/shape/ShapeDrawCommand.ts#L390)
+[lib/shape/ShapeDrawCommand.ts:420](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/shape/ShapeDrawCommand.ts#L420)
 
 ___
 
@@ -313,7 +312,7 @@ List of values in format
 
 #### Defined in
 
-[src/lib/shape/ShapeDrawCommand.ts:155](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/shape/ShapeDrawCommand.ts#L155)
+[lib/shape/ShapeDrawCommand.ts:163](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/shape/ShapeDrawCommand.ts#L163)
 
 ___
 
@@ -321,7 +320,7 @@ ___
 
 ▸ `Static` **getBoundingBox**(`coords`): [`number`, `number`, `number`, `number`]
 
-Calculates a bounding box for coordinates
+Calculates a bounding box for coordinates.
 
 #### Parameters
 
@@ -337,7 +336,7 @@ List with values in format [x, y, width, height]
 
 #### Defined in
 
-[src/lib/shape/ShapeDrawCommand.ts:99](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/shape/ShapeDrawCommand.ts#L99)
+[lib/shape/ShapeDrawCommand.ts:105](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/shape/ShapeDrawCommand.ts#L105)
 
 ___
 
@@ -363,4 +362,4 @@ Returns a list that consists of
 
 #### Defined in
 
-[src/lib/shape/ShapeDrawCommand.ts:52](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/shape/ShapeDrawCommand.ts#L52)
+[lib/shape/ShapeDrawCommand.ts:56](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/shape/ShapeDrawCommand.ts#L56)

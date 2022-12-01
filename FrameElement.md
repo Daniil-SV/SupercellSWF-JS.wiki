@@ -20,7 +20,7 @@ Bind index in MovieClip.binds
 
 #### Defined in
 
-[src/lib/interfaces.ts:36](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/interfaces.ts#L36)
+[lib/utils.ts:63](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/utils.ts#L63)
 
 ___
 
@@ -32,7 +32,7 @@ Color index in swf.banks[MovieClip.bankIndex].colors
 
 #### Defined in
 
-[src/lib/interfaces.ts:46](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/interfaces.ts#L46)
+[lib/utils.ts:73](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/utils.ts#L73)
 
 ___
 
@@ -44,4 +44,4 @@ Matrix index in swf.banks[MovieClip.bankIndex].matrices
 
 #### Defined in
 
-[src/lib/interfaces.ts:41](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/interfaces.ts#L41)
+[lib/utils.ts:68](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/utils.ts#L68)

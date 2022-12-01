@@ -1,6 +1,21 @@
 # Class: Texture
 
-Texture (or sprite sheet) which is used in sc file for [ShapeDrawCommand](../wiki/ShapeDrawCommand)
+Texture (or sprite sheet) which is used in sc file for ShapeDrawCommand.
+
+**`Example`**
+
+```ts
+// Initializing Texture Object
+let atlas = await Image.load("example.png");
+let texture = new Texture({
+		pixelFormat = CHANNEL_FORMATS["RGBA"][1], // "RGBA4"
+		magFilter = FILTERS.GL_NEAREST,
+		minFilter = FILTERS.GL_NEAREST, //Turn off pixel smoothing. Maybe.
+		linear: true,
+		downscaling: true,
+		image: atlas
+});
+```
 
 ## Table of contents
 
@@ -45,7 +60,7 @@ Texture (or sprite sheet) which is used in sc file for [ShapeDrawCommand](../wik
 
 #### Defined in
 
-[src/lib/texture/texture.ts:155](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/texture/texture.ts#L155)
+[lib/texture/index.ts:173](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/texture/index.ts#L173)
 
 ## Properties
 
@@ -53,11 +68,11 @@ Texture (or sprite sheet) which is used in sc file for [ShapeDrawCommand](../wik
 
 • **downscaling**: `boolean` = `true`
 
-Allows you to use mipmaps on texture
+Allows you to use mipmaps on texture.
 
 #### Defined in
 
-[src/lib/texture/texture.ts:95](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/texture/texture.ts#L95)
+[lib/texture/index.ts:110](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/texture/index.ts#L110)
 
 ___
 
@@ -65,11 +80,11 @@ ___
 
 • **image**: `Image`
 
-Texture image
+Texture image.
 
 #### Defined in
 
-[src/lib/texture/texture.ts:100](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/texture/texture.ts#L100)
+[lib/texture/index.ts:115](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/texture/index.ts#L115)
 
 ___
 
@@ -81,7 +96,7 @@ If enabled, writes a pixel linearly. Otherwise, it uses a special pixel blocking
 
 #### Defined in
 
-[src/lib/texture/texture.ts:90](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/texture/texture.ts#L90)
+[lib/texture/index.ts:105](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/texture/index.ts#L105)
 
 ___
 
@@ -89,11 +104,11 @@ ___
 
 • **magFilter**: [`FILTERS`](../wiki/FILTERS) = `FILTERS.GL_LINEAR`
 
-[Mag filter](https://gdbooks.gitbooks.io/legacyopengl/content/Chapter7/MinMag.html);
+[Mag filter](https://gdbooks.gitbooks.io/legacyopengl/content/Chapter7/MinMag.html).
 
 #### Defined in
 
-[src/lib/texture/texture.ts:80](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/texture/texture.ts#L80)
+[lib/texture/index.ts:95](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/texture/index.ts#L95)
 
 ___
 
@@ -101,11 +116,11 @@ ___
 
 • **minFilter**: [`FILTERS`](../wiki/FILTERS) = `FILTERS.GL_NEAREST`
 
-[Min filter](https://gdbooks.gitbooks.io/legacyopengl/content/Chapter7/MinMag.html);
+[Min filter](https://gdbooks.gitbooks.io/legacyopengl/content/Chapter7/MinMag.html).
 
 #### Defined in
 
-[src/lib/texture/texture.ts:85](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/texture/texture.ts#L85)
+[lib/texture/index.ts:100](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/texture/index.ts#L100)
 
 ___
 
@@ -113,11 +128,11 @@ ___
 
 • **pixelFormat**: `string` = `'GL_RGBA8'`
 
-[Texture pixel type](https://www.khronos.org/opengl/wiki/Image_Format)
+[Texture pixel type](https://www.khronos.org/opengl/wiki/Image_Format).
 
 #### Defined in
 
-[src/lib/texture/texture.ts:75](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/texture/texture.ts#L75)
+[lib/texture/index.ts:90](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/texture/index.ts#L90)
 
 ## Accessors
 
@@ -125,13 +140,15 @@ ___
 
 • `get` **channels**(): `number`
 
+Texture channels count.
+
 #### Returns
 
 `number`
 
 #### Defined in
 
-[src/lib/texture/texture.ts:102](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/texture/texture.ts#L102)
+[lib/texture/index.ts:120](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/texture/index.ts#L120)
 
 • `set` **channels**(`count`): `void`
 
@@ -147,7 +164,7 @@ ___
 
 #### Defined in
 
-[src/lib/texture/texture.ts:105](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/texture/texture.ts#L105)
+[lib/texture/index.ts:123](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/texture/index.ts#L123)
 
 ___
 
@@ -155,7 +172,7 @@ ___
 
 • `get` **height**(): `number`
 
-Texture image width
+Texture image height.
 
 #### Returns
 
@@ -163,7 +180,7 @@ Texture image width
 
 #### Defined in
 
-[src/lib/texture/texture.ts:148](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/texture/texture.ts#L148)
+[lib/texture/index.ts:166](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/texture/index.ts#L166)
 
 • `set` **height**(`newHeigth`): `void`
 
@@ -179,7 +196,7 @@ Texture image width
 
 #### Defined in
 
-[src/lib/texture/texture.ts:151](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/texture/texture.ts#L151)
+[lib/texture/index.ts:169](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/texture/index.ts#L169)
 
 ___
 
@@ -187,7 +204,7 @@ ___
 
 • `get` **width**(): `number`
 
-Texture image width
+Texture image width.
 
 #### Returns
 
@@ -195,7 +212,7 @@ Texture image width
 
 #### Defined in
 
-[src/lib/texture/texture.ts:138](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/texture/texture.ts#L138)
+[lib/texture/index.ts:156](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/texture/index.ts#L156)
 
 • `set` **width**(`newWidth`): `void`
 
@@ -211,7 +228,7 @@ Texture image width
 
 #### Defined in
 
-[src/lib/texture/texture.ts:141](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/texture/texture.ts#L141)
+[lib/texture/index.ts:159](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/texture/index.ts#L159)
 
 ## Methods
 
@@ -229,7 +246,7 @@ Clones Texture object.
 
 #### Defined in
 
-[src/lib/texture/texture.ts:360](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/texture/texture.ts#L360)
+[lib/texture/index.ts:360](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/texture/index.ts#L360)
 
 ___
 
@@ -241,7 +258,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `data` | `any` |
+| `data` | [`JSONObject`](../wiki/JSONObject) |
 
 #### Returns
 
@@ -249,7 +266,7 @@ ___
 
 #### Defined in
 
-[src/lib/texture/texture.ts:345](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/texture/texture.ts#L345)
+[lib/texture/index.ts:383](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/texture/index.ts#L383)
 
 ___
 
@@ -275,7 +292,7 @@ Current Texture instance
 
 #### Defined in
 
-[src/lib/texture/texture.ts:166](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/texture/texture.ts#L166)
+[lib/texture/index.ts:186](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/texture/index.ts#L186)
 
 ___
 
@@ -299,7 +316,7 @@ Method that writes Texture tag to buffer.
 
 #### Defined in
 
-[src/lib/texture/texture.ts:247](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/texture/texture.ts#L247)
+[lib/texture/index.ts:269](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/texture/index.ts#L269)
 
 ___
 
@@ -323,4 +340,4 @@ ___
 
 #### Defined in
 
-[src/lib/texture/texture.ts:333](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/texture/texture.ts#L333)
+[lib/texture/index.ts:371](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/texture/index.ts#L371)

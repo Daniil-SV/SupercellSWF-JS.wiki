@@ -37,11 +37,11 @@ An object that is used to transform the object's color properties in  MovieClipF
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `options?` | `Partial`<`Omit`<[`Color`](../wiki/Color), ``"load"`` \| ``"toJSON"`` \| ``"save"`` \| ``"fromJSON"`` \| ``"clone"``\>\> | Initial values |
+| `options?` | `Partial`<`Omit`<[`Color`](../wiki/Color), ``"load"`` \| ``"save"`` \| ``"clone"`` \| ``"toJSON"`` \| ``"fromJSON"``\>\> | Initial values |
 
 #### Defined in
 
-[src/lib/transforms/color.ts:53](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/color.ts#L53)
+[lib/bank/color.ts:53](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/color.ts#L53)
 
 ## Properties
 
@@ -53,7 +53,7 @@ Alpha addition
 
 #### Defined in
 
-[src/lib/transforms/color.ts:13](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/color.ts#L13)
+[lib/bank/color.ts:13](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/color.ts#L13)
 
 ___
 
@@ -65,7 +65,7 @@ Alpha multiply
 
 #### Defined in
 
-[src/lib/transforms/color.ts:33](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/color.ts#L33)
+[lib/bank/color.ts:33](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/color.ts#L33)
 
 ___
 
@@ -77,7 +77,7 @@ Blue addition
 
 #### Defined in
 
-[src/lib/transforms/color.ts:28](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/color.ts#L28)
+[lib/bank/color.ts:28](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/color.ts#L28)
 
 ___
 
@@ -89,7 +89,7 @@ Blue multiply
 
 #### Defined in
 
-[src/lib/transforms/color.ts:48](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/color.ts#L48)
+[lib/bank/color.ts:48](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/color.ts#L48)
 
 ___
 
@@ -101,7 +101,7 @@ Green addition
 
 #### Defined in
 
-[src/lib/transforms/color.ts:23](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/color.ts#L23)
+[lib/bank/color.ts:23](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/color.ts#L23)
 
 ___
 
@@ -113,7 +113,7 @@ Green multiply
 
 #### Defined in
 
-[src/lib/transforms/color.ts:43](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/color.ts#L43)
+[lib/bank/color.ts:43](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/color.ts#L43)
 
 ___
 
@@ -125,7 +125,7 @@ Red addition
 
 #### Defined in
 
-[src/lib/transforms/color.ts:18](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/color.ts#L18)
+[lib/bank/color.ts:18](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/color.ts#L18)
 
 ___
 
@@ -137,7 +137,7 @@ Red multiply
 
 #### Defined in
 
-[src/lib/transforms/color.ts:38](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/color.ts#L38)
+[lib/bank/color.ts:38](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/color.ts#L38)
 
 ## Methods
 
@@ -155,7 +155,7 @@ Clones Color object.
 
 #### Defined in
 
-[src/lib/transforms/color.ts:137](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/color.ts#L137)
+[lib/bank/color.ts:137](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/color.ts#L137)
 
 ___
 
@@ -175,7 +175,7 @@ ___
 
 #### Defined in
 
-[src/lib/transforms/color.ts:113](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/color.ts#L113)
+[lib/bank/color.ts:113](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/color.ts#L113)
 
 ___
 
@@ -200,7 +200,7 @@ Current Color instance
 
 #### Defined in
 
-[src/lib/transforms/color.ts:62](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/color.ts#L62)
+[lib/bank/color.ts:62](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/color.ts#L62)
 
 ___
 
@@ -222,7 +222,7 @@ Method that writes Color transform tag to buffer.
 
 #### Defined in
 
-[src/lib/transforms/color.ts:79](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/color.ts#L79)
+[lib/bank/color.ts:79](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/color.ts#L79)
 
 ___
 
@@ -241,4 +241,4 @@ ___
 
 #### Defined in
 
-[src/lib/transforms/color.ts:97](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/transforms/color.ts#L97)
+[lib/bank/color.ts:97](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/bank/color.ts#L97)

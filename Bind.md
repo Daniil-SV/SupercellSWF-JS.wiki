@@ -20,7 +20,7 @@ Blending method that bind should use.
 
 #### Defined in
 
-[src/lib/interfaces.ts:88](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/interfaces.ts#L88)
+[lib/utils.ts:128](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/utils.ts#L128)
 
 ___
 
@@ -32,7 +32,7 @@ Object ID.
 
 #### Defined in
 
-[src/lib/interfaces.ts:83](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/interfaces.ts#L83)
+[lib/utils.ts:123](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/utils.ts#L123)
 
 ___
 
@@ -44,4 +44,4 @@ Name of bind. Usually used in the game code to define a specific bind.
 
 #### Defined in
 
-[src/lib/interfaces.ts:93](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/interfaces.ts#L93)
+[lib/utils.ts:133](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/utils.ts#L133)

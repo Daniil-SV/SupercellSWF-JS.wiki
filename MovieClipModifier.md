@@ -1,7 +1,16 @@
 # Class: MovieClipModifier
 
 Frame modifier. Has an ID and can only be used in MovieClips.
-Attached to binds and used in frames to indicate some other behavior in frame
+Attached to binds and used in frames to indicate some other behavior in frame.
+
+**`Example`**
+
+```ts
+// Initializing an Class with "Mask" type.
+let modifier = new MovieClipModifier({
+		modifier: MODIFIERS.MASK
+});
+```
 
 ## Table of contents
 
@@ -31,11 +40,11 @@ Attached to binds and used in frames to indicate some other behavior in frame
 
 | Name | Type |
 | :------ | :------ |
-| `options?` | `Partial`<`Omit`<[`MovieClipModifier`](../wiki/MovieClipModifier), ``"load"`` \| ``"toJSON"`` \| ``"save"`` \| ``"fromJSON"`` \| ``"clone"``\>\> |
+| `options?` | `Partial`<`Omit`<[`MovieClipModifier`](../wiki/MovieClipModifier), ``"load"`` \| ``"save"`` \| ``"clone"`` \| ``"toJSON"`` \| ``"fromJSON"``\>\> |
 
 #### Defined in
 
-[src/lib/movie_clip/modifier.ts:30](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/modifier.ts#L30)
+[lib/movie_clip/modifier.ts:45](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/modifier.ts#L45)
 
 ## Properties
 
@@ -47,7 +56,7 @@ Modifier type
 
 #### Defined in
 
-[src/lib/movie_clip/modifier.ts:28](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/modifier.ts#L28)
+[lib/movie_clip/modifier.ts:43](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/modifier.ts#L43)
 
 ## Methods
 
@@ -65,7 +74,7 @@ Clones MovieClipModifier object.
 
 #### Defined in
 
-[src/lib/movie_clip/modifier.ts:102](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/modifier.ts#L102)
+[lib/movie_clip/modifier.ts:110](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/modifier.ts#L110)
 
 ___
 
@@ -77,7 +86,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `data` | `any` |
+| `data` | [`JSONObject`](../wiki/JSONObject) |
 
 #### Returns
 
@@ -85,7 +94,7 @@ ___
 
 #### Defined in
 
-[src/lib/movie_clip/modifier.ts:93](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/modifier.ts#L93)
+[lib/movie_clip/modifier.ts:120](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/modifier.ts#L120)
 
 ___
 
@@ -110,7 +119,7 @@ Current Modifier instance
 
 #### Defined in
 
-[src/lib/movie_clip/modifier.ts:40](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/modifier.ts#L40)
+[lib/movie_clip/modifier.ts:57](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/modifier.ts#L57)
 
 ___
 
@@ -118,7 +127,7 @@ ___
 
 ▸ **save**(`id`, `swf`): `void`
 
-Method that writes Modifier tag to buffer.
+Method that writes Modifier tag to SWF buffer.
 
 #### Parameters
 
@@ -133,7 +142,7 @@ Method that writes Modifier tag to buffer.
 
 #### Defined in
 
-[src/lib/movie_clip/modifier.ts:66](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/modifier.ts#L66)
+[lib/movie_clip/modifier.ts:84](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/modifier.ts#L84)
 
 ___
 
@@ -151,4 +160,4 @@ ___
 
 #### Defined in
 
-[src/lib/movie_clip/modifier.ts:87](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/modifier.ts#L87)
+[lib/movie_clip/modifier.ts:114](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/modifier.ts#L114)

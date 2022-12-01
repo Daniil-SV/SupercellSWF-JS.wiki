@@ -23,7 +23,7 @@ Has all blend methods that a bind can have.
 
 #### Defined in
 
-[src/lib/movie_clip/movie_clip.ts:23](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/movie_clip.ts#L23)
+[lib/movie_clip/index.ts:23](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/index.ts#L23)
 
 ___
 
@@ -33,7 +33,7 @@ ___
 
 #### Defined in
 
-[src/lib/movie_clip/movie_clip.ts:22](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/movie_clip.ts#L22)
+[lib/movie_clip/index.ts:22](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/index.ts#L22)
 
 ___
 
@@ -43,7 +43,7 @@ ___
 
 #### Defined in
 
-[src/lib/movie_clip/movie_clip.ts:17](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/movie_clip.ts#L17)
+[lib/movie_clip/index.ts:17](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/index.ts#L17)
 
 ___
 
@@ -53,7 +53,7 @@ ___
 
 #### Defined in
 
-[src/lib/movie_clip/movie_clip.ts:18](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/movie_clip.ts#L18)
+[lib/movie_clip/index.ts:18](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/index.ts#L18)
 
 ___
 
@@ -63,7 +63,7 @@ ___
 
 #### Defined in
 
-[src/lib/movie_clip/movie_clip.ts:21](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/movie_clip.ts#L21)
+[lib/movie_clip/index.ts:21](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/index.ts#L21)
 
 ___
 
@@ -73,7 +73,7 @@ ___
 
 #### Defined in
 
-[src/lib/movie_clip/movie_clip.ts:16](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/movie_clip.ts#L16)
+[lib/movie_clip/index.ts:16](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/index.ts#L16)
 
 ___
 
@@ -83,7 +83,7 @@ ___
 
 #### Defined in
 
-[src/lib/movie_clip/movie_clip.ts:19](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/movie_clip.ts#L19)
+[lib/movie_clip/index.ts:19](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/index.ts#L19)
 
 ___
 
@@ -93,4 +93,4 @@ ___
 
 #### Defined in
 
-[src/lib/movie_clip/movie_clip.ts:20](https://github.com/Daniil-SV/SC/blob/04f0c4a/src/lib/movie_clip/movie_clip.ts#L20)
+[lib/movie_clip/index.ts:20](https://github.com/Daniil-SV/SC/blob/a11ad3e/src/lib/movie_clip/index.ts#L20)
